@@ -1,0 +1,15 @@
+name: Test GitHub Runner
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - name: Hello World
+        run: echo "GitHub Runner is working!"
